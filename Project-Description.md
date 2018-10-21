@@ -1,7 +1,5 @@
-Project Name: Smart DoorBell
-
-Project Description:
-
+# Project Name: Smart DoorBell
+## Project Description:
 Our project idea is based on a doorbell with an attached camera. The idea is that if someone is using your doorbell you will get notified by a mail notification. The mail will contain an image of the person who used the doorbell. This way you get an exact idea about who used your doorbell.
 
 The system can also be used in a case, where you are not interested in answering the door. This might be the case, since the person using the doorbell is someone you aren't interested in talking to at the moment etc.

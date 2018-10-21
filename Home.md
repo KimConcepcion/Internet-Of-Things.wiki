@@ -1,5 +1,3 @@
-Welcome to the Internet-Of-Things wiki!
-
 Project Name: Smart DoorBell
 
 Project Description:
